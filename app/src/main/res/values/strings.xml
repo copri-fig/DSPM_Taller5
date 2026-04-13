@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">DSPM_Taller5</string>
+    <string name="tv">FONDO COLOR</string>
+    <string name="btn1">ROJO</string>
+    <string name="btn2">AZUL</string>
+    <string name="btn3">VERDE</string>
 </resources>
